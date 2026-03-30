@@ -2,6 +2,15 @@
 
 Sistema completo (backend + frontend) para el registro y consulta de comuneros del Consejo Regional Indigena del Cauca (CRIC), con enfoque territorial y control de acceso.
 
+## Demo en Produccion
+
+🌐 **https://d18vwgjs0gy921.cloudfront.net**
+
+| Rol      | Email              | Password     |
+|----------|--------------------|--------------|
+| Admin    | admin@cric.org     | Admin123!    |
+| Operador | operador@cric.org  | Operador123! |
+
 ## Arquitectura
 
 ### Local (Docker Compose)
