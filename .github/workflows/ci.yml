@@ -106,7 +106,9 @@ jobs:
           fi
 
       - name: Seed database
-        working-directory: packages/backend
+        if: ${{ secrets.DATABASE_URL != '' }}
+        working-directory: packages/backend/lambda-package
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          JWT_SECRET: ${{ secrets.JWT_SECRET }}
         run: node dist/seed.js
