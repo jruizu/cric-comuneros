@@ -82,9 +82,7 @@ jobs:
           mkdir -p lambda-package
           cp -r dist lambda-package/
           cp package.json lambda-package/
-          cd lambda-package
-          npm install --omit=dev
-          zip -qr ../lambda.zip .
+          cd lambda-package && npm install --omit=dev && zip -qr ../lambda.zip . && cd ..
           FUNCTION_NAME="${{ vars.LAMBDA_FUNCTION_NAME || 'cric-comuneros-api' }}"
           aws lambda update-function-code \
             --function-name "$FUNCTION_NAME" \
