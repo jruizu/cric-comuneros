@@ -1,0 +1,4 @@
+aws_region   = "us-east-1"
+project_name = "cric-comuneros"
+database_url = "postgresql://postgres.[ref]:[password]@aws-0-[region].pooler.supabase.com:6543/postgres"
+jwt_secret   = "your-production-secret"
